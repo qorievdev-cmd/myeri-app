@@ -24,3 +24,13 @@ _(добавьте позже: screenshots/welcome.png, login.png, home.png, adm
 ```bash
 npm ci
 npx expo start
+## Скриншоты
+
+| Приветствие | Вход | Главная |
+|---|---|---|
+| ![](screenshots/welcome.png) | ![](screenshots/login.png) | ![](screenshots/home.png) |
+
+| Услуги | Профиль | Админ-панель |
+|---|---|---|
+| ![](screenshots/services.png) | ![](screenshots/profile.png) | ![](screenshots/admin.png) |
+```
