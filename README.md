@@ -25,6 +25,10 @@
 | ----------------------------- | ---------------------------- | -------------------------- |
 | ![](screenshots/services.png) | ![](screenshots/profile.png) | ![](screenshots/admin.png) |
 
+## Скачать
+
+[APK v1.0.0](https://github.com/qorievdev-cmd/myeri-app/releases/latest)
+
 ## Запуск
 
 ```bash
